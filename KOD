@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int sequenceMember(int n) {
+    if (n == 1) {
+        return 1;
+    }
+    return sequenceMember(n - 1) + 2;
+}
+int main() {
+    int n;
+    cout << "Vvedit nomer chlena radu (n): ";
+    cin >> n;
+
+    if (n <= 0) {
+        cout << "Nomer maye buti bilshe 0!" << endl;
+    }
+    else {
+        cout << n << "-th chlen radu dorivnue: " << sequenceMember(n) << endl;
+    }
+    return 0;
+}
